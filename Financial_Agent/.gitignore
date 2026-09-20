@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+src/data/faiss_index/
+.streamlit/
+.coverage
+htmlcov/
