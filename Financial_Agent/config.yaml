@@ -1,0 +1,31 @@
+llm:
+  provider: google
+  model: gemini-2.0-flash
+  embedding_model: models/embedding-001
+  temperature: 0.3
+
+rag:
+  knowledge_base_dir: src/data/knowledge_base
+  index_dir: src/data/faiss_index
+  chunk_size: 600
+  chunk_overlap: 80
+  top_k: 4
+
+market_data:
+  cache_ttl_seconds: 300
+  default_history_period: 6mo
+  news_limit: 5
+
+goal_planning:
+  expected_annual_return:
+    conservative: 0.04
+    moderate: 0.06
+    aggressive: 0.08
+
+app:
+  title: "Financial_Agent"
+  disclaimer: >
+    Financial_Agent provides general financial education only. It is not a
+    licensed financial advisor and does not provide personalized investment,
+    tax, or legal advice. Always consult a qualified professional before
+    making financial decisions.
